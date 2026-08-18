@@ -33,4 +33,4 @@ Analyst Trainee at Cognizant with a strong focus on **Python and software develo
 
  🔗 Connect
 
-[LinkedIn](www.linkedin.com/in/pujitha-sai) • [Portfolio]([YOUR_PORTFOLIO_URL](https://portfolio-gray-seven-c473n5dyvx.vercel.app/))
+[LinkedIn](www.linkedin.com/in/pujitha-sai) • [Portfolio](https://portfolio-gray-seven-c473n5dyvx.vercel.app/)
